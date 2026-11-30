@@ -46,7 +46,7 @@ python plot_results.py
 
 This project was completed collaboratively by three members. The following table records the agreed file commit allocation, rather than claiming exclusive authorship of the collaborative work. Each member will commit their assigned files through their own GitHub account.
 
-| Contributor | GitHub | Assigned files |
+| Contributor | GitHub | Contributions|
 | --- | --- | --- |
 | Rakshan Udhayakumar | [@Rakshan07120](https://github.com/Rakshan07120) | `dlx.py`, `requirements.txt`, `README.md`, `.gitignore` |
 | Sathyaa Nandhagopal | [@sathyaanandhagopal21-ux](https://github.com/sathyaanandhagopal21-ux) | `timetable_dlx.py`, `Sem4_Timetable.xlsx`, `timetable_result.json`, `timetable_experiments.json` |
