@@ -1,0 +1,8 @@
+# Python 3.8 or newer
+#
+# dlx.py              -> standard library only (no packages needed)
+# plot_results.py     -> matplotlib
+# timetable_dlx.py    -> openpyxl (only for the Excel export)
+
+matplotlib>=3.5
+openpyxl>=3.0
